@@ -13,6 +13,7 @@ const nextConfig: NextConfig = {
   // so they never clobber a dev server's or a real build's `.next`.
   ...(process.env.NEXT_DIST_DIR ? { distDir: process.env.NEXT_DIST_DIR } : {}),
   experimental: {
+    agentUpgrade: "security",
     // The proxy buffers request bodies up to this size and silently truncates
     // past it; task attachments are capped at 25 MB (server/attachments).
     proxyClientMaxBodySize: "26mb",
