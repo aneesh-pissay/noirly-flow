@@ -28,7 +28,7 @@ export function ActivityFeed({ workspaceId, taskId, members }: Props) {
 
   return (
     <section>
-      <p className="mb-2 font-mono text-[10px] uppercase tracking-[0.16em] text-[var(--muted-foreground)]">
+      <p className="mb-2 font-mono text-[0.75rem] text-[var(--muted-foreground)]">
         Activity
       </p>
       {activityQuery.isLoading ? (
@@ -48,7 +48,7 @@ export function ActivityFeed({ workspaceId, taskId, members }: Props) {
               </p>
               <time
                 dateTime={event.createdAt}
-                className="font-mono text-[10px] text-[var(--muted-foreground)]"
+                className="font-mono text-[0.75rem] text-[var(--muted-foreground)]"
               >
                 {new Date(event.createdAt).toLocaleString()}
               </time>

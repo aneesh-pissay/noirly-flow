@@ -153,7 +153,7 @@ export function MembersPanel({ workspaceId, currentUserId, canManage }: Props) {
             </Button>
           </form>
           {sentTo ? (
-            <p role="status" className="mt-3 font-mono text-[11px] uppercase tracking-wide text-[var(--muted-foreground)]">
+            <p role="status" className="mt-3 font-mono text-[0.75rem] text-[var(--muted-foreground)]">
               Invitation sent to {sentTo}
             </p>
           ) : null}
@@ -233,7 +233,7 @@ export function MembersPanel({ workspaceId, currentUserId, canManage }: Props) {
                 return (
                   <li key={invite.id} className="flex flex-wrap items-center gap-x-3 gap-y-1 py-2 text-sm">
                     <span className="min-w-0 flex-1 truncate text-[var(--foreground)]">{who}</span>
-                    <span className="font-mono text-[11px] uppercase tracking-wide text-[var(--muted-foreground)]">{invite.role}</span>
+                    <span className="font-mono text-[0.75rem] text-[var(--muted-foreground)]">{invite.role}</span>
                     <span className="text-xs text-[var(--muted-foreground)]">Expires {expiryLabel(invite.expiresAt)}</span>
                     <Button
                       type="button"
@@ -258,7 +258,7 @@ export function MembersPanel({ workspaceId, currentUserId, canManage }: Props) {
 
       <section className="overflow-hidden border border-[var(--hairline)] bg-[var(--surface)]">
         <table className="w-full text-left text-sm">
-          <thead className="font-mono text-[10px] uppercase tracking-wide text-[var(--muted-foreground)]">
+          <thead className="font-mono text-[0.75rem] text-[var(--muted-foreground)]">
             <tr className="border-b border-[var(--hairline)]">
               <th className="px-4 py-3">Member</th>
               <th className="px-4 py-3">Role</th>
@@ -298,7 +298,7 @@ export function MembersPanel({ workspaceId, currentUserId, canManage }: Props) {
                   <p className="text-[var(--foreground)]">
                     {member.displayName}
                     {member.isCreator ? (
-                      <span className="ml-2 rounded-full border border-[var(--accent)] px-1.5 py-0.5 align-middle font-mono text-[9px] uppercase tracking-[0.12em] text-[var(--accent)]">
+                      <span className="ml-2 rounded-full border border-[var(--accent)] px-1.5 py-0.5 align-middle font-mono text-[0.75rem] text-[var(--accent)]">
                         Creator
                       </span>
                     ) : null}
@@ -326,7 +326,7 @@ export function MembersPanel({ workspaceId, currentUserId, canManage }: Props) {
                       ))}
                     </select>
                   ) : (
-                    <span className="font-mono text-xs uppercase text-[var(--muted-foreground)]">
+                    <span className="font-mono text-xs text-[var(--muted-foreground)]">
                       {member.role}
                     </span>
                   )}

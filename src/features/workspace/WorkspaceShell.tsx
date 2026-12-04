@@ -38,7 +38,7 @@ export function WorkspaceShell({
   if (workspaceQuery.isError) {
     return (
       <PageContainer size="sm">
-        <h1 className="font-display text-3xl font-semibold tracking-tight">
+        <h1 className="font-display text-3xl font-medium tracking-tight">
           Workspace unavailable
         </h1>
         <p className="text-sm text-[var(--muted-foreground)]">

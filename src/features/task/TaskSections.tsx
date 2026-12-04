@@ -82,7 +82,7 @@ export function TaskSections({ workspaceId, sections, queryKey, actions }: {
       {error ? <p role="alert" className="text-sm text-[var(--accent)]">{error}</p> : null}
       {sections.map((section) => (
         <div key={section.key} aria-labelledby={`section-${section.key}`} role="group">
-          <h2 id={`section-${section.key}`} className={`mb-2 font-mono text-[11px] uppercase tracking-[0.16em] ${section.tone === "alert" ? "text-[var(--accent)]" : "text-[var(--muted-foreground)]"}`}>
+          <h2 id={`section-${section.key}`} className={`mb-2 font-mono text-[0.75rem] ${section.tone === "alert" ? "text-[var(--accent)]" : "text-[var(--muted-foreground)]"}`}>
             {section.label} <span className="text-[var(--muted-foreground)]">· {section.tasks.length}</span>
           </h2>
           <ul className="divide-y divide-[var(--hairline)] border-y border-[var(--hairline)]">
@@ -119,7 +119,7 @@ export function TaskSections({ workspaceId, sections, queryKey, actions }: {
                     <TaskRepeatBadge rule={task.recurrence} />
                     <TaskSubtaskBadge count={task.subtaskCount} />
                     <TaskTagChips workspaceId={task.workspaceId} tagIds={task.tagIds} />
-                    <span className="font-mono text-[11px] uppercase tracking-wide text-[var(--muted-foreground)]">
+                    <span className="font-mono text-[0.75rem] text-[var(--muted-foreground)]">
                       {task.projectId ? projectName.get(task.projectId) ?? "Project" : "Inbox"}
                     </span>
                   </div>

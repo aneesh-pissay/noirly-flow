@@ -55,7 +55,7 @@ export function WebhooksSection({ workspaceId }: { workspaceId: string }) {
   const list = hooks.data?.webhooks ?? [];
   return (
     <section aria-labelledby="webhooks-title" className="border border-[var(--hairline)] bg-[var(--surface)] p-5">
-      <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-[var(--muted-foreground)]">Developers</p>
+      <p className="font-mono text-[0.75rem] text-[var(--muted-foreground)]">Developers</p>
       <h2 id="webhooks-title" className="mt-1 text-sm font-medium text-[var(--foreground)]">Webhooks</h2>
       <p className="mt-2 text-sm text-[var(--muted-foreground)]">
         Flow sends a signed POST to your URL when something happens in this workspace. Failed deliveries are retried for

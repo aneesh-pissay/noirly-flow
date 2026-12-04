@@ -44,7 +44,7 @@ function Agenda({ workspaceId, mode }: { workspaceId: string; mode: AgendaMode }
   return (
     <section className="flex flex-col gap-6">
       <header>
-        <h1 className="text-2xl font-semibold text-[var(--foreground)]">{heading}</h1>
+        <h1 className="text-2xl font-medium text-[var(--foreground)]">{heading}</h1>
         <p className="mt-1 text-sm text-[var(--muted-foreground)]">
           {subtitle}{tasksQuery.data ? ` · ${tasks.length} open` : ""}
         </p>

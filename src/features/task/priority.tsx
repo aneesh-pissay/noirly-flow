@@ -30,7 +30,7 @@ export function PriorityBadge({ priority }: { priority: TaskPriority }) {
   const tone = PRIORITY_TONES[priority];
   return (
     <span
-      className={`inline-flex items-center gap-1.5 font-mono text-[11px] uppercase tracking-wide ${tone.text}`}
+      className={`inline-flex items-center gap-1.5 font-mono text-[0.75rem] ${tone.text}`}
     >
       <span aria-hidden className={`size-2 shrink-0 rounded-full ${tone.dot}`} />
       {priority === "none" ? "no priority" : priority}

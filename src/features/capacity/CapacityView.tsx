@@ -52,7 +52,7 @@ function Capacity({ workspaceId }: { workspaceId: string }) {
     <section className="flex flex-col gap-5">
       <header className="flex flex-wrap items-center justify-between gap-3">
         <div>
-          <h1 className="text-2xl font-semibold text-[var(--foreground)]">Capacity</h1>
+          <h1 className="text-2xl font-medium text-[var(--foreground)]">Capacity</h1>
           <p className="mt-1 text-sm text-[var(--muted-foreground)]">
             Open work due each day (task durations) against each person&apos;s hours. {format(days[0]!, { month: "short", day: "numeric" })} – {format(days[6]!, { month: "short", day: "numeric", year: "numeric" })}
           </p>
@@ -70,9 +70,9 @@ function Capacity({ workspaceId }: { workspaceId: string }) {
         <table className="w-full min-w-[44rem] text-sm">
           <thead>
             <tr className="border-b border-[var(--hairline)]">
-              <th scope="col" className="p-2 text-left font-mono text-[11px] uppercase tracking-wide text-[var(--muted-foreground)]">Person</th>
+              <th scope="col" className="p-2 text-left font-mono text-[0.75rem] text-[var(--muted-foreground)]">Person</th>
               {days.map((day) => (
-                <th key={dayKey(day)} scope="col" className="p-2 text-center font-mono text-[11px] uppercase tracking-wide text-[var(--muted-foreground)]">
+                <th key={dayKey(day)} scope="col" className="p-2 text-center font-mono text-[0.75rem] text-[var(--muted-foreground)]">
                   {format(day, { weekday: "short", day: "numeric" })}
                 </th>
               ))}
@@ -111,8 +111,8 @@ function Capacity({ workspaceId }: { workspaceId: string }) {
                           <span aria-hidden className="mt-1 block h-1 overflow-hidden rounded bg-[var(--surface-2)]">
                             <span className={`block h-full ${over ? "bg-red-500" : "bg-[var(--accent)]"}`} style={{ width: `${percent}%` }} />
                           </span>
-                          {over ? <span className="mt-0.5 block text-[10px] text-red-600 dark:text-red-400">Over {hoursLabel(over)}</span> : null}
-                          {cell.unestimated ? <span className="mt-0.5 block text-[10px] text-[var(--muted-foreground)]">+{cell.unestimated} unestimated</span> : null}
+                          {over ? <span className="mt-0.5 block text-[0.75rem] text-red-600 dark:text-red-400">Over {hoursLabel(over)}</span> : null}
+                          {cell.unestimated ? <span className="mt-0.5 block text-[0.75rem] text-[var(--muted-foreground)]">+{cell.unestimated} unestimated</span> : null}
                         </button>
                       </td>
                     );

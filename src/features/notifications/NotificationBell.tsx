@@ -111,7 +111,7 @@ export function NotificationBell() {
         {unread ? (
           <span
             aria-hidden
-            className="absolute -right-1 -top-1 flex h-4 min-w-4 items-center justify-center rounded-full bg-[var(--accent)] px-1 font-mono text-[10px] leading-none text-[var(--accent-ink)]"
+            className="absolute -right-1 -top-1 flex h-4 min-w-4 items-center justify-center rounded-full bg-[var(--accent)] px-1 font-mono text-[0.75rem] leading-none text-[var(--accent-ink)]"
           >
             {unread > 99 ? "99+" : unread}
           </span>
@@ -179,7 +179,7 @@ export function NotificationBell() {
                         {item.read ? null : <span className="sr-only">Unread: </span>}
                         {describe(item)} <span className="font-medium">“{item.taskTitle}”</span>
                       </span>
-                      <time dateTime={item.createdAt} className="shrink-0 font-mono text-[10px] text-[var(--muted-foreground)]">
+                      <time dateTime={item.createdAt} className="shrink-0 font-mono text-[0.75rem] text-[var(--muted-foreground)]">
                         {ago(item.createdAt)}
                       </time>
                     </button>

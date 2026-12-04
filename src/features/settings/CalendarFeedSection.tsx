@@ -41,7 +41,7 @@ export function CalendarFeedSection({ timezone }: { timezone: string | null }) {
 
   return (
     <section className="border border-[var(--hairline)] bg-[var(--surface)] p-5">
-      <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-[var(--muted-foreground)]">
+      <p className="font-mono text-[0.75rem] text-[var(--muted-foreground)]">
         Integrations
       </p>
       <h2 className="mt-1 text-sm font-medium text-[var(--foreground)]">Calendar</h2>

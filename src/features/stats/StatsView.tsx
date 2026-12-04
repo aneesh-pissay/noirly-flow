@@ -23,7 +23,7 @@ function Tile({ label, value, note }: { label: string; value: string; note?: str
   return (
     <div className="h-full rounded-[var(--r-lg)] border border-[var(--hairline)] bg-[var(--surface)] p-4">
       <p className="text-xs text-[var(--muted-foreground)]">{label}</p>
-      <p className="mt-1 text-2xl font-semibold tabular-nums text-[var(--foreground)]">{value}</p>
+      <p className="mt-1 text-2xl font-medium tabular-nums text-[var(--foreground)]">{value}</p>
       {note ? <p className="mt-1 text-xs text-[var(--muted-foreground)]">{note}</p> : null}
     </div>
   );
@@ -66,7 +66,7 @@ function Stats({ workspaceId }: { workspaceId: string }) {
   return (
     <section className="flex flex-col gap-5">
       <header>
-        <h1 className="text-2xl font-semibold text-[var(--foreground)]">Your stats</h1>
+        <h1 className="text-2xl font-medium text-[var(--foreground)]">Your stats</h1>
         <p className="mt-1 text-sm text-[var(--muted-foreground)]">Tasks assigned to you, or unassigned ones you created, in this workspace.</p>
       </header>
       <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4" role="list" aria-label="Summary">

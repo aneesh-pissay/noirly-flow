@@ -121,7 +121,7 @@ export function ProductGoogleOneTap({
   return (
     <div className={available ? "flex flex-col gap-2" : "hidden"}>
       <div ref={buttonRef} className="flex min-h-10 w-full justify-center" />
-      <p className="font-mono text-[10px] tracking-[0.12em] uppercase text-[var(--muted-foreground)]">
+      <p className="font-mono text-[0.75rem] text-[var(--muted-foreground)]">
         Google One Tap · pick any account
       </p>
     </div>

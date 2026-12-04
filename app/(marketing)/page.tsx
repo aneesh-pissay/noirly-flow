@@ -58,7 +58,7 @@ export default async function LandingPage() {
             <BrandMark className="size-[4.25rem] md:size-20" />
             <p className="eyebrow mt-7">Tasks &amp; projects</p>
             <h1 className="display-lg mt-4 text-balance">
-              Boards that move as fast as the team.
+              Boards that move as fast as the team
             </h1>
             <p className="lede mt-5 text-center">
               Workspaces, boards, and realtime updates in one Flow — for you alone
@@ -68,7 +68,7 @@ export default async function LandingPage() {
             <div className="mt-9 w-full max-w-xs">
               <NoirlyLoginButton redirectTo="/inbox" />
             </div>
-            <p className="meta mt-4">Opens Noirly Identity in a secure popup</p>
+            <p className="field-hint mt-4">Opens Noirly Identity in a secure popup</p>
           </div>
         </section>
 

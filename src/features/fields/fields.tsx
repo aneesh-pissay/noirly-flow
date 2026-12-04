@@ -89,7 +89,7 @@ function FieldManager({ projectId, canWrite }: { projectId: string; canWrite: bo
                       if (next && next !== field.name) run.mutate(() => api.updateField(field.id, { name: next }));
                     }} />
                 ) : <span className="flex-1 text-sm text-[var(--foreground)]">{field.name}</span>}
-                <span className="w-14 shrink-0 text-right font-mono text-[11px] uppercase tracking-wide text-[var(--muted-foreground)]">{FIELD_TYPE_LABEL[field.type]}</span>
+                <span className="w-14 shrink-0 text-right font-mono text-[0.75rem] text-[var(--muted-foreground)]">{FIELD_TYPE_LABEL[field.type]}</span>
                 {canWrite ? (
                   <button type="button" className={smallButton} disabled={run.isPending} aria-label={`Delete field ${field.name}`}
                     onClick={() => { if (window.confirm(`Delete “${field.name}” and its value on every task?`)) run.mutate(() => api.deleteField(field.id)); }}>
@@ -175,7 +175,7 @@ export function TaskFieldChips({ projectId, values, members }: { projectId: stri
       {fields.map((field) => {
         const text = formatFieldValue(field, values[field.id], names);
         return text ? (
-          <span key={field.id} className="max-w-48 truncate rounded-full border border-[var(--hairline)] px-2 py-0.5 text-[11px] text-[var(--muted-foreground)]">
+          <span key={field.id} className="max-w-48 truncate rounded-full border border-[var(--hairline)] px-2 py-0.5 text-[0.75rem] text-[var(--muted-foreground)]">
             {field.name}: <span className="text-[var(--foreground)]">{text}</span>
           </span>
         ) : null;

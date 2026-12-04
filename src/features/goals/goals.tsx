@@ -39,7 +39,7 @@ export function StateChip({ state }: { state: GoalState }) {
   const label = STATE_LABEL[state];
   if (!label) return null;
   return (
-    <span className={`font-mono text-[11px] uppercase tracking-wide ${state === "overdue" ? "text-[var(--accent)]" : "text-[var(--muted-foreground)]"}`}>
+    <span className={`font-mono text-[0.75rem] ${state === "overdue" ? "text-[var(--accent)]" : "text-[var(--muted-foreground)]"}`}>
       {label}
     </span>
   );

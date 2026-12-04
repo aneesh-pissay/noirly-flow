@@ -49,7 +49,7 @@ export function PublicFormView({ publicId, form }: { publicId: string; form: Pub
   if (state === "sent") {
     return (
       <section aria-live="polite" className="rounded-[var(--r-lg)] border border-[var(--hairline)] bg-[var(--surface)] p-6">
-        <h1 className="text-xl font-semibold text-[var(--foreground)]">Thanks, it&apos;s in</h1>
+        <h1 className="text-xl font-medium text-[var(--foreground)]">Thanks, it&apos;s in</h1>
         <p className="mt-2 whitespace-pre-line text-sm text-[var(--muted-foreground)]">{form.confirmation ?? "Your response was sent."}</p>
         <button type="button" className="mt-4 text-sm underline" onClick={() => {
           setTitle(""); setDetails(""); setAnswers({}); setErrors({}); setState("idle");
@@ -73,7 +73,7 @@ export function PublicFormView({ publicId, form }: { publicId: string; form: Pub
   return (
     <form onSubmit={submit} noValidate className="flex flex-col gap-5 rounded-[var(--r-lg)] border border-[var(--hairline)] bg-[var(--surface)] p-6">
       <header>
-        <h1 className="text-2xl font-semibold text-[var(--foreground)]">{form.name}</h1>
+        <h1 className="text-2xl font-medium text-[var(--foreground)]">{form.name}</h1>
         {form.intro ? <p className="mt-2 whitespace-pre-line text-sm text-[var(--muted-foreground)]">{form.intro}</p> : null}
       </header>
 

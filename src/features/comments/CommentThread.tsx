@@ -142,7 +142,7 @@ export function CommentThread({
 
   return (
     <section>
-      <p className="mb-2 font-mono text-[10px] uppercase tracking-[0.16em] text-[var(--muted-foreground)]">
+      <p className="mb-2 font-mono text-[0.75rem] text-[var(--muted-foreground)]">
         Comments
       </p>
       <ul className="space-y-3">
@@ -161,12 +161,12 @@ export function CommentThread({
                 <div className="flex items-center gap-1">
                   <time
                     dateTime={comment.createdAt}
-                    className="font-mono text-[10px] text-[var(--muted-foreground)]"
+                    className="font-mono text-[0.75rem] text-[var(--muted-foreground)]"
                   >
                     {new Date(comment.createdAt).toLocaleString()}
                   </time>
                   {comment.editedAt ? (
-                    <span title={`Edited ${new Date(comment.editedAt).toLocaleString()}`} className="font-mono text-[10px] text-[var(--muted-foreground)]">
+                    <span title={`Edited ${new Date(comment.editedAt).toLocaleString()}`} className="font-mono text-[0.75rem] text-[var(--muted-foreground)]">
                       · edited
                     </span>
                   ) : null}

@@ -32,7 +32,7 @@ export function TagChips({ tagIds, tags }: { tagIds: string[]; tags: Tag[] }) {
         const tag = byId.get(id);
         if (!tag) return [];
         return [
-          <span key={id} className="inline-flex items-center gap-1 font-mono text-[11px] tracking-wide text-[var(--muted-foreground)]">
+          <span key={id} className="inline-flex items-center gap-1 font-mono text-[0.75rem] text-[var(--muted-foreground)]">
             <span aria-hidden className="size-2 rounded-full" style={{ backgroundColor: tag.color }} />@{tag.name}
           </span>,
         ];

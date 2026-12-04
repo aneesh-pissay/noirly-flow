@@ -65,7 +65,7 @@ export function TemplateManager({ workspaceId, canEdit }: { workspaceId: string;
         <li key={template.id} className="flex flex-wrap items-center justify-between gap-2 py-2">
           <span className="text-sm text-[var(--foreground)]">
             {template.name}{" "}
-            <span className="font-mono text-[11px] uppercase tracking-wide text-[var(--muted-foreground)]">
+            <span className="font-mono text-[0.75rem] text-[var(--muted-foreground)]">
               {template.kind} · {templateSize(template)} task{templateSize(template) === 1 ? "" : "s"}
               {template.kind === "project" && template.data.sections.length ? ` · ${template.data.sections.length} sections` : ""}
             </span>

@@ -123,7 +123,7 @@ function FormManager({ workspaceId, projectId, canWrite }: { workspaceId: string
                 </div>
                 <div className="flex items-center gap-2">
                   <input readOnly value={link} aria-label={`Link to ${form.name}`} onFocus={(event) => event.currentTarget.select()}
-                    className="h-8 min-w-0 flex-1 border border-[var(--hairline)] bg-[var(--bg)] px-2 font-mono text-[11px] text-[var(--foreground)]" />
+                    className="h-8 min-w-0 flex-1 border border-[var(--hairline)] bg-[var(--bg)] px-2 font-mono text-[0.75rem] text-[var(--foreground)]" />
                   <button type="button" className={smallButton} onClick={() => void navigator.clipboard.writeText(link)}>Copy</button>
                   <a href={link} target="_blank" rel="noreferrer" className={smallButton}>Open</a>
                 </div>
@@ -203,7 +203,7 @@ function FormEditor({ workspaceId, projectId, initial, saving, error, onSave, on
       </label>
 
       <fieldset className="flex flex-col gap-2">
-        <legend className="mb-1 font-mono text-[10px] uppercase tracking-[0.16em] text-[var(--muted-foreground)]">More questions</legend>
+        <legend className="mb-1 font-mono text-[0.75rem] text-[var(--muted-foreground)]">More questions</legend>
         {draft.questionsDraft.map((q, index) => {
           const n = index + 1;
           return (
@@ -238,7 +238,7 @@ function FormEditor({ workspaceId, projectId, initial, saving, error, onSave, on
       </fieldset>
 
       <fieldset className="grid gap-2 sm:grid-cols-2">
-        <legend className="mb-1 font-mono text-[10px] uppercase tracking-[0.16em] text-[var(--muted-foreground)]">New tasks get</legend>
+        <legend className="mb-1 font-mono text-[0.75rem] text-[var(--muted-foreground)]">New tasks get</legend>
         <label className={labelClass}>Priority
           <select value={draft.defaults.priority} onChange={(event) => setDefaults({ priority: event.target.value as FormBody["defaults"]["priority"] })} className={inputClass}>
             {TASK_PRIORITIES.map((p) => <option key={p} value={p}>{PRIORITY_LABEL[p]}</option>)}

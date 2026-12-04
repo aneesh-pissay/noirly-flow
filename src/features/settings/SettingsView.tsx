@@ -120,7 +120,7 @@ export function SettingsView({
       <section className="border border-[var(--hairline)] bg-[var(--surface)] p-5">
         <div className="flex flex-wrap items-end justify-between gap-3">
           <div>
-            <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-[var(--muted-foreground)]">
+            <p className="font-mono text-[0.75rem] text-[var(--muted-foreground)]">
               Noirly Identity
             </p>
             <h2 className="mt-1 text-sm font-medium text-[var(--foreground)]">
@@ -132,7 +132,7 @@ export function SettingsView({
               href={`${identityHome}/account`}
               target="_blank"
               rel="noreferrer"
-              className="font-mono text-[11px] uppercase tracking-wide text-[var(--muted-foreground)] hover:text-[var(--foreground)]"
+              className="font-mono text-[0.75rem] text-[var(--muted-foreground)] hover:text-[var(--foreground)]"
             >
               Open Identity →
             </a>
@@ -156,7 +156,7 @@ export function SettingsView({
       </section>
 
       <section className="border border-[var(--hairline)] bg-[var(--surface)] p-5">
-        <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-[var(--muted-foreground)]">
+        <p className="font-mono text-[0.75rem] text-[var(--muted-foreground)]">
           Noirly Flow
         </p>
         <h2 className="mt-1 text-sm font-medium text-[var(--foreground)]">
@@ -230,7 +230,7 @@ export function SettingsView({
               {saveMutation.isPending ? "Saving…" : "Save Flow profile"}
             </Button>
             {saved ? (
-              <p className="font-mono text-[11px] uppercase tracking-wide text-[var(--muted-foreground)]">
+              <p className="font-mono text-[0.75rem] text-[var(--muted-foreground)]">
                 Saved
               </p>
             ) : null}

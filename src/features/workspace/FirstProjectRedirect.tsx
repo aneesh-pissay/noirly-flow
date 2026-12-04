@@ -25,10 +25,10 @@ export function FirstProjectRedirect({ workspaceId }: { workspaceId: string }) {
   if (workspaceQuery.isSuccess && workspaceQuery.data.projects.length === 0) {
     return (
       <main className="mx-auto flex w-full max-w-lg flex-col gap-3 px-6 py-16">
-        <p className="font-mono text-[11px] tracking-[0.2em] uppercase text-[var(--muted-foreground)]">
+        <p className="font-mono text-[0.75rem] tracking-[0.2em] text-[var(--muted-foreground)]">
           Workspace
         </p>
-        <h1 className="mt-2 font-display text-5xl font-semibold tracking-tight">
+        <h1 className="mt-2 font-display text-5xl font-medium tracking-tight">
           No projects yet
         </h1>
         <p className="text-sm text-[var(--muted-foreground)]">

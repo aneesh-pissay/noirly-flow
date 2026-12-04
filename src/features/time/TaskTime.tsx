@@ -65,7 +65,7 @@ export function TaskTime({ taskId, canWrite }: { taskId: string; canWrite: boole
 
   return (
     <section aria-label="Time">
-      <p className="mb-2 font-mono text-[10px] uppercase tracking-[0.16em] text-[var(--muted-foreground)]">
+      <p className="mb-2 font-mono text-[0.75rem] text-[var(--muted-foreground)]">
         Time · {hoursLabel(total)} tracked
       </p>
       {canWrite ? (
@@ -130,7 +130,7 @@ export function RunningTimerChip() {
   if (!running) return null;
   return (
     <div role="region" aria-label="Running timer" className="flex max-w-[16rem] items-center gap-2 rounded-xl border border-[var(--accent)] px-2 py-1 text-xs">
-      <span aria-hidden className="size-2 shrink-0 animate-pulse rounded-full bg-[var(--accent)]" />
+      <span aria-hidden className="size-2 shrink-0 rounded-full bg-[var(--accent)]" />
       <Link href={`/w/${running.workspaceId}/t/${running.entry.taskId}`} className="min-w-0 truncate text-[var(--foreground)] hover:underline">
         {running.taskTitle}
       </Link>

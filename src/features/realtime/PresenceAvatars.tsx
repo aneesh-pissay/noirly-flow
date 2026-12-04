@@ -33,7 +33,7 @@ export function PresenceAvatars({
             <li
               key={member.clientId}
               title={name}
-              className="flex h-7 w-7 items-center justify-center rounded-full border border-[var(--background)] bg-[var(--surface)] text-[11px] font-medium text-[var(--foreground)]"
+              className="flex h-7 w-7 items-center justify-center rounded-full border border-[var(--background)] bg-[var(--surface)] text-[0.75rem] font-medium text-[var(--foreground)]"
             >
               {initial}
             </li>
@@ -41,7 +41,7 @@ export function PresenceAvatars({
         })}
       </ul>
       {extra > 0 ? (
-        <span className="font-mono text-[11px] text-[var(--muted-foreground)]">
+        <span className="font-mono text-[0.75rem] text-[var(--muted-foreground)]">
           +{extra}
         </span>
       ) : null}

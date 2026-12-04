@@ -27,7 +27,7 @@ export function WorkspaceIcon({ workspace, size = "sm" }: { workspace: Pick<Work
   const box = size === "lg" ? "size-10 text-xl rounded-xl" : "size-5 text-[11px] rounded-md";
   return (
     <span aria-hidden
-      className={`inline-grid shrink-0 place-items-center font-semibold leading-none ${box} ${workspace.color ? "text-black/80" : "bg-[var(--surface-2)] text-[var(--muted-foreground)]"}`}
+      className={`inline-grid shrink-0 place-items-center font-medium leading-none ${box} ${workspace.color ? "text-black/80" : "bg-[var(--surface-2)] text-[var(--muted-foreground)]"}`}
       style={workspace.color ? { backgroundColor: workspace.color } : undefined}>
       {workspace.icon ?? workspaceInitial(workspace.name)}
     </span>

@@ -26,7 +26,7 @@ export function TaskReminderSelect({ value, hasTime, onChange, disabled = false,
         <option value="">No reminder</option>
         {options.map((minutes) => <option key={minutes} value={minutes}>{describeReminder(minutes)}</option>)}
       </select>
-      {!hasTime ? <span className="block text-[11px] text-[var(--muted-foreground)]">Add a due time to set a reminder.</span> : null}
+      {!hasTime ? <span className="block text-[0.75rem] text-[var(--muted-foreground)]">Add a due time to set a reminder.</span> : null}
     </>
   );
 }

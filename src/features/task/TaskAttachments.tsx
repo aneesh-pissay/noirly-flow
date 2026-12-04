@@ -87,7 +87,7 @@ export function TaskAttachments({ taskId, canWrite }: { taskId: string; canWrite
       <div className="mb-2 flex items-center justify-between">
         <p
           id={`attachments-${taskId}`}
-          className="font-mono text-[10px] uppercase tracking-[0.16em] text-[var(--muted-foreground)]"
+          className="font-mono text-[0.75rem] text-[var(--muted-foreground)]"
         >
           Attachments{attachments.length ? ` · ${attachments.length}` : ""}
         </p>
@@ -138,7 +138,7 @@ export function TaskAttachments({ taskId, canWrite }: { taskId: string; canWrite
                 >
                   {attachment.filename}
                 </a>
-                <span className="shrink-0 font-mono text-[10px] text-[var(--muted-foreground)]">
+                <span className="shrink-0 font-mono text-[0.75rem] text-[var(--muted-foreground)]">
                   {formatSize(attachment.sizeBytes)}
                 </span>
                 {canRemove ? (

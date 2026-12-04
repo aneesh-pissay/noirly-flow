@@ -26,7 +26,7 @@ export function FiltersIndex({ workspaceId }: { workspaceId: string }) {
   return (
     <section className="flex flex-col gap-8">
       <header>
-        <h1 className="text-2xl font-semibold text-[var(--foreground)]">Filters</h1>
+        <h1 className="text-2xl font-medium text-[var(--foreground)]">Filters</h1>
         <p className="mt-1 text-sm text-[var(--muted-foreground)]">Saved searches across every project. Only you see your filters.</p>
       </header>
       {filters.data?.filters.length ? (

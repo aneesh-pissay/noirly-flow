@@ -95,7 +95,7 @@ export function TaskSubtasks({ workspaceId, task, canWrite }: { workspaceId: str
 
   return (
     <section aria-label="Subtasks">
-      <p className="mb-2 font-mono text-[10px] uppercase tracking-[0.16em] text-[var(--muted-foreground)]">
+      <p className="mb-2 font-mono text-[0.75rem] text-[var(--muted-foreground)]">
         Subtasks{list.length ? ` · ${done}/${list.length}` : ""}
       </p>
       {subtasks.isPending ? <p className="text-xs text-[var(--muted-foreground)]">Loading…</p> : null}
@@ -110,7 +110,7 @@ export function TaskSubtasks({ workspaceId, task, canWrite }: { workspaceId: str
               {subtask.title}
             </button>
             {subtask.subtaskCount ? (
-              <span className="shrink-0 font-mono text-[11px] text-[var(--muted-foreground)]">{subtask.subtaskCount.done}/{subtask.subtaskCount.total}</span>
+              <span className="shrink-0 font-mono text-[0.75rem] text-[var(--muted-foreground)]">{subtask.subtaskCount.done}/{subtask.subtaskCount.total}</span>
             ) : null}
           </li>
         ))}

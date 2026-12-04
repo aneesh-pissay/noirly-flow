@@ -144,10 +144,10 @@ export function ProjectChat({ workspaceId, projectId }: { workspaceId: string; p
     <div className="flex h-full min-h-[28rem] flex-col gap-4">
       <header className="flex flex-wrap items-end justify-between gap-3">
         <div>
-          <p className="font-mono text-[11px] uppercase tracking-[0.18em] text-[var(--muted-foreground)]">
+          <p className="font-mono text-[0.75rem] text-[var(--muted-foreground)]">
             {projectName}
           </p>
-          <h2 className="mt-2 font-display text-3xl font-semibold tracking-tight md:text-4xl">Chat</h2>
+          <h2 className="mt-2 font-display text-3xl font-medium tracking-tight md:text-4xl">Chat</h2>
           <p className="mt-2 text-sm text-[var(--muted-foreground)]">
             Everyone in this workspace can read it{canPost ? "" : " · view only"}
           </p>
@@ -226,7 +226,7 @@ export function ProjectChat({ workspaceId, projectId }: { workspaceId: string; p
                     {newDay ? (
                       <div className="my-3 flex items-center gap-3" aria-hidden>
                         <span className="h-px flex-1 bg-[var(--hairline)]" />
-                        <span className="font-mono text-[10px] uppercase tracking-[0.16em] text-[var(--muted-foreground)]">
+                        <span className="font-mono text-[0.75rem] text-[var(--muted-foreground)]">
                           {dayLabel(message.createdAt)}
                         </span>
                         <span className="h-px flex-1 bg-[var(--hairline)]" />
@@ -257,7 +257,7 @@ export function ProjectChat({ workspaceId, projectId }: { workspaceId: string; p
                             <span className="text-sm font-medium text-[var(--foreground)]">{name}</span>
                             <time
                               dateTime={message.createdAt}
-                              className="text-[11px] text-[var(--muted-foreground)]"
+                              className="text-[0.75rem] text-[var(--muted-foreground)]"
                             >
                               {timeLabel(message.createdAt)}
                             </time>

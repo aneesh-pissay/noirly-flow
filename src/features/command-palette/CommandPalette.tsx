@@ -188,7 +188,7 @@ export function CommandPalette({ workspaces }: Props) {
         </Command.Empty>
 
         {searchQuery.isFetching && debounced.length >= 2 ? (
-          <p className="px-3 py-2 font-mono text-[10px] uppercase tracking-wide text-[var(--muted-foreground)]">
+          <p className="px-3 py-2 font-mono text-[0.75rem] text-[var(--muted-foreground)]">
             <span className="busy-dots mr-2 text-[var(--foreground)]">···</span>
             Searching
           </p>
@@ -203,7 +203,7 @@ export function CommandPalette({ workspaces }: Props) {
               className={itemClass}
             >
               <span>Create task “{createTitle}”</span>
-              <span className="font-mono text-[10px] uppercase tracking-wide text-[var(--muted-foreground)]">
+              <span className="font-mono text-[0.75rem] text-[var(--muted-foreground)]">
                 {workspaceName}
               </span>
             </Command.Item>
@@ -214,7 +214,7 @@ export function CommandPalette({ workspaces }: Props) {
               className={itemClass}
             >
               <span>Create project “{createTitle}”</span>
-              <span className="font-mono text-[10px] uppercase tracking-wide text-[var(--muted-foreground)]">
+              <span className="font-mono text-[0.75rem] text-[var(--muted-foreground)]">
                 {workspaceName}
               </span>
             </Command.Item>
@@ -332,7 +332,7 @@ export function CommandPalette({ workspaces }: Props) {
               className={itemClass}
             >
               <span>{workspace.name}</span>
-              <span className="font-mono text-[10px] uppercase tracking-wide text-[var(--muted-foreground)]">
+              <span className="font-mono text-[0.75rem] text-[var(--muted-foreground)]">
                 {workspace.kind}
               </span>
             </Command.Item>
@@ -362,7 +362,7 @@ export function CommandPalette({ workspaces }: Props) {
                 className={itemClass}
               >
                 <span className="truncate">{task.title}</span>
-                <span className="font-mono text-[10px] uppercase tracking-wide text-[var(--muted-foreground)]">
+                <span className="font-mono text-[0.75rem] text-[var(--muted-foreground)]">
                   {task.status.replaceAll("_", " ")}
                 </span>
               </Command.Item>
@@ -375,12 +375,12 @@ export function CommandPalette({ workspaces }: Props) {
           {error}
         </p>
       ) : busy ? (
-        <p className="border-t border-[var(--hairline)] px-4 py-2 font-mono text-[10px] uppercase tracking-wide text-[var(--muted-foreground)]">
+        <p className="border-t border-[var(--hairline)] px-4 py-2 font-mono text-[0.75rem] text-[var(--muted-foreground)]">
           <span className="busy-dots mr-2 text-[var(--foreground)]">···</span>
           {busy}
         </p>
       ) : (
-        <p className="border-t border-[var(--hairline)] px-4 py-2 font-mono text-[10px] uppercase tracking-wide text-[var(--muted-foreground)]">
+        <p className="border-t border-[var(--hairline)] px-4 py-2 font-mono text-[0.75rem] text-[var(--muted-foreground)]">
           Esc to close · Enter to run
         </p>
       )}

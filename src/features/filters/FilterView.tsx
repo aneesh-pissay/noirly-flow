@@ -59,7 +59,7 @@ export function FilterView({ workspaceId, filterId }: { workspaceId: string; fil
     <section className="flex flex-col gap-6">
       <header className="flex flex-wrap items-start justify-between gap-3">
         <div className="min-w-0">
-          <h1 className="text-2xl font-semibold text-[var(--foreground)]">{filter.name}</h1>
+          <h1 className="text-2xl font-medium text-[var(--foreground)]">{filter.name}</h1>
           <p className="mt-1 text-sm text-[var(--muted-foreground)]">
             <code>{filter.query}</code>{compiled?.ok && tasksQuery.data ? ` · ${matches.length} open` : ""}
           </p>

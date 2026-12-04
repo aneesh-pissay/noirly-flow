@@ -418,10 +418,10 @@ export function TaskWorkspace({ workspaceId, projectId, projectName }: Props) {
       ) : null}
       <header className="flex flex-wrap items-start justify-between gap-4">
         <div className="min-w-0">
-          <p className="font-mono text-[11px] tracking-[0.18em] uppercase text-[var(--muted-foreground)]">
+          <p className="font-mono text-[0.75rem] text-[var(--muted-foreground)]">
             {headerName}
           </p>
-          <h2 className="mt-2 font-display text-3xl font-semibold tracking-tight md:text-4xl">
+          <h2 className="mt-2 font-display text-3xl font-medium tracking-tight md:text-4xl">
             Tasks
           </h2>
           <p className="mt-2 text-sm text-[var(--muted-foreground)]">

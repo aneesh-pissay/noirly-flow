@@ -148,7 +148,7 @@ export function TaskCreateDialog({ draft }: {
       className="fixed inset-0 m-auto max-h-[90dvh] w-[calc(100%_-_2rem)] max-w-2xl overflow-y-auto rounded-2xl border border-[var(--hairline)] bg-[var(--surface)] p-0 text-[var(--foreground)] shadow-xl backdrop:bg-black/50">
       <form onSubmit={(event) => { event.preventDefault(); if (finalTitle && canWrite && !create.isPending && !datesInvalid) create.mutate(); }}>
         <header className="flex items-center justify-between border-b border-[var(--hairline)] p-5">
-          <div><h2 id="create-task-title" className="text-xl font-semibold">Create task</h2><p className="mt-1 text-sm text-[var(--muted-foreground)]">Only the title is required.</p></div>
+          <div><h2 id="create-task-title" className="text-xl font-medium">Create task</h2><p className="mt-1 text-sm text-[var(--muted-foreground)]">Only the title is required.</p></div>
           <button type="button" onClick={dismiss} disabled={create.isPending} className="min-h-10 px-3 disabled:opacity-50">Cancel</button>
         </header>
         <fieldset disabled={create.isPending || !canWrite} className="space-y-4 p-5 disabled:opacity-60">

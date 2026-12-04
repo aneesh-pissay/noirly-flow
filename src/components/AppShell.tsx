@@ -180,13 +180,13 @@ export function AppShell({ user, initialWorkspaces, children }: Props) {
                     hover or keyboard focus only. */}
                 <kbd
                   aria-hidden
-                  className="rounded-md border border-[var(--hairline)] px-1.5 py-0.5 font-mono text-[10px] opacity-0 transition-opacity group-hover:opacity-100 group-focus-visible:opacity-100"
+                  className="rounded-md border border-[var(--hairline)] px-1.5 py-0.5 font-mono text-[0.75rem] opacity-0 transition-opacity group-hover:opacity-100 group-focus-visible:opacity-100"
                 >
                   <ShortcutLabel />
                 </kbd>
               </button>
               <div>
-                <p className="px-1 pb-2 font-mono text-[10px] uppercase tracking-[0.16em] text-[var(--muted-foreground)]">
+                <p className="px-1 pb-2 font-mono text-[0.75rem] text-[var(--muted-foreground)]">
                   Workspaces
                 </p>
                 <ul className="flex flex-col gap-0.5">
@@ -202,7 +202,7 @@ export function AppShell({ user, initialWorkspaces, children }: Props) {
                           </span>
                           {workspace.kind.toLowerCase() !==
                           workspace.name.toLowerCase() ? (
-                            <span className="shrink-0 font-mono text-[10px] uppercase tracking-wide opacity-60">
+                            <span className="shrink-0 font-mono text-[0.75rem] opacity-60">
                               {workspace.kind}
                             </span>
                           ) : null}
@@ -225,7 +225,7 @@ export function AppShell({ user, initialWorkspaces, children }: Props) {
             <div className="space-y-3">
               <div>
                 <p className="truncate text-sm">{user.displayName}</p>
-                <p className="truncate font-mono text-[11px] text-[var(--muted-foreground)]">
+                <p className="truncate font-mono text-[0.75rem] text-[var(--muted-foreground)]">
                   {user.email}
                 </p>
               </div>
@@ -235,7 +235,7 @@ export function AppShell({ user, initialWorkspaces, children }: Props) {
         }}
         header={{
           brand: (
-            <p className="font-display text-sm font-semibold tracking-tight">
+            <p className="font-display text-sm font-medium tracking-tight">
               Noirly Flow
             </p>
           ),

@@ -209,7 +209,7 @@ function AutomationManager({ workspaceId, projectId, canWrite }: { workspaceId: 
             <input value={name} onChange={(event) => setName(event.target.value)} maxLength={80} placeholder="e.g. Escalate finished work" className={inputClass} />
           </label>
           <fieldset className="flex flex-col gap-1">
-            <legend className="mb-1 font-mono text-[10px] uppercase tracking-[0.16em] text-[var(--muted-foreground)]">When</legend>
+            <legend className="mb-1 font-mono text-[0.75rem] text-[var(--muted-foreground)]">When</legend>
             <div className="flex gap-2">
               <select aria-label="Trigger" value={trigger} className={inputClass}
                 onChange={(event) => { const next = event.target.value as AutomationTrigger["type"]; setTrigger(next); setTo(""); }}>
@@ -254,7 +254,7 @@ function StepList({ legend, kind, types, steps, setSteps, lookups }: {
   const update = (index: number, next: Step) => setSteps(steps.map((step, i) => (i === index ? next : step)));
   return (
     <fieldset className="flex flex-col gap-2">
-      <legend className="mb-1 font-mono text-[10px] uppercase tracking-[0.16em] text-[var(--muted-foreground)]">{legend}</legend>
+      <legend className="mb-1 font-mono text-[0.75rem] text-[var(--muted-foreground)]">{legend}</legend>
       {steps.map((step, index) => {
         const choices = choicesFor(step.type, lookups);
         const n = index + 1;

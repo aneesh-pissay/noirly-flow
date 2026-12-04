@@ -23,7 +23,7 @@ export function FilterNav({ workspaceId }: { workspaceId: string }) {
   return (
     <section className="mt-5">
       <div className="flex items-center justify-between px-2 pb-2">
-        <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-[var(--muted-foreground)]">Filters</p>
+        <p className="font-mono text-[0.75rem] text-[var(--muted-foreground)]">Filters</p>
         <NavLink href={base} className="text-xs text-[var(--foreground)] hover:underline">
           {filters.data?.filters.length ? "Manage" : "New"}
         </NavLink>

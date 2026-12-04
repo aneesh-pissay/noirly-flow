@@ -44,7 +44,7 @@ export function TaskDependencies({ workspaceId, task, value, onChange, canWrite 
   return (
     <section aria-label="Dependencies" className="space-y-3">
       <div>
-        <p className="mb-2 font-mono text-[10px] uppercase tracking-[0.16em] text-[var(--muted-foreground)]">
+        <p className="mb-2 font-mono text-[0.75rem] text-[var(--muted-foreground)]">
           Blocked by{task.blocked ? " · waiting" : ""}
         </p>
         {value.length ? (
@@ -94,7 +94,7 @@ export function TaskDependencies({ workspaceId, task, value, onChange, canWrite 
       </div>
       {blocking.data?.tasks.length ? (
         <div>
-          <p className="mb-2 font-mono text-[10px] uppercase tracking-[0.16em] text-[var(--muted-foreground)]">Blocking</p>
+          <p className="mb-2 font-mono text-[0.75rem] text-[var(--muted-foreground)]">Blocking</p>
           <ul className="space-y-1">
             {blocking.data.tasks.map((t) => (
               <li key={t.id}>

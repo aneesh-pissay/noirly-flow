@@ -129,7 +129,7 @@ function Timeline({ workspaceId }: { workspaceId: string }) {
     <section className="flex flex-col gap-4">
       <header className="flex flex-wrap items-center justify-between gap-3">
         <div>
-          <h1 className="text-2xl font-semibold text-[var(--foreground)]">Timeline</h1>
+          <h1 className="text-2xl font-medium text-[var(--foreground)]">Timeline</h1>
           <p className="mt-1 text-sm text-[var(--muted-foreground)]">{rangeLabel}</p>
         </div>
         <div className="flex flex-wrap items-center gap-2">
@@ -158,7 +158,7 @@ function Timeline({ workspaceId }: { workspaceId: string }) {
               return (
                 <div key={day.toISOString()} role="group" aria-label={new Intl.DateTimeFormat(undefined, { dateStyle: "full" }).format(day)}
                   className="min-w-0 border-l border-[var(--hairline)] p-1.5">
-                  <p className={`text-center font-mono text-[11px] uppercase tracking-wide ${today ? "text-[var(--accent)]" : "text-[var(--muted-foreground)]"}`}>
+                  <p className={`text-center font-mono text-[0.75rem] ${today ? "text-[var(--accent)]" : "text-[var(--muted-foreground)]"}`}>
                     {new Intl.DateTimeFormat(undefined, { weekday: "short", day: "numeric" }).format(day)}
                   </p>
                   <ul className="mt-1 space-y-0.5">
@@ -166,7 +166,7 @@ function Timeline({ workspaceId }: { workspaceId: string }) {
                       <li key={task.id}>
                         <button type="button" title={task.title}
                           onClick={() => open(task)}
-                          className={`w-full truncate rounded border border-[var(--hairline)] bg-[var(--surface-2)] px-1 text-left text-[11px] ${task.status === "done" ? "text-[var(--muted-foreground)] line-through" : "text-[var(--foreground)]"}`}>
+                          className={`w-full truncate rounded border border-[var(--hairline)] bg-[var(--surface-2)] px-1 text-left text-[0.75rem] ${task.status === "done" ? "text-[var(--muted-foreground)] line-through" : "text-[var(--foreground)]"}`}>
                           {task.title}
                         </button>
                       </li>
@@ -182,7 +182,7 @@ function Timeline({ workspaceId }: { workspaceId: string }) {
             <div className="relative grid" style={{ gridTemplateColumns: columns, height: 24 * HOUR_PX }}>
               <div className="relative">
                 {Array.from({ length: 24 }, (_, hour) => (
-                  <span key={hour} className="absolute right-1.5 -translate-y-1/2 font-mono text-[10px] text-[var(--muted-foreground)]" style={{ top: hour * HOUR_PX }}>
+                  <span key={hour} className="absolute right-1.5 -translate-y-1/2 font-mono text-[0.75rem] text-[var(--muted-foreground)]" style={{ top: hour * HOUR_PX }}>
                     {hour ? new Intl.DateTimeFormat(undefined, { hour: "numeric" }).format(new Date(2000, 0, 1, hour)) : ""}
                   </span>
                 ))}
@@ -211,7 +211,7 @@ function Timeline({ workspaceId }: { workspaceId: string }) {
                           {task.blocked ? <Lock size={10} aria-label="Blocked" /> : null}
                           <span className="truncate font-medium">{task.title}</span>
                         </span>
-                        <span className="block truncate text-[10px] text-[var(--muted-foreground)]">
+                        <span className="block truncate text-[0.75rem] text-[var(--muted-foreground)]">
                           {formatTime(task.dueAt!)}{task.durationMinutes ? ` · ${formatDuration(task.durationMinutes)}` : ""}
                         </span>
                         {/* The bottom edge resizes. */}
@@ -232,7 +232,7 @@ function Timeline({ workspaceId }: { workspaceId: string }) {
       </div>
 
       <aside aria-label="To schedule" className="rounded-[var(--r-lg)] border border-[var(--hairline)] bg-[var(--surface)] p-3">
-        <h2 className="font-mono text-[11px] uppercase tracking-[0.16em] text-[var(--muted-foreground)]">To schedule</h2>
+        <h2 className="font-mono text-[0.75rem] text-[var(--muted-foreground)]">To schedule</h2>
         <p className="mt-1 text-xs text-[var(--muted-foreground)]">Drag a task onto the timeline to give it a time.</p>
         <input value={scheduleSearch} onChange={(event) => setScheduleSearch(event.target.value)} aria-label="Find a task to schedule"
           placeholder="Search…" className="mt-2 h-8 w-full rounded-lg border border-[var(--hairline)] bg-[var(--bg)] px-2 text-xs text-[var(--foreground)]" />
@@ -244,7 +244,7 @@ function Timeline({ workspaceId }: { workspaceId: string }) {
                 onPointerDown={(event) => begin(event, task, "place")}
                 className={`w-full cursor-grab touch-none select-none truncate rounded-md border border-[var(--hairline)] bg-[var(--surface-2)] px-2 py-1.5 text-left text-xs text-[var(--foreground)] hover:border-[var(--accent)] ${preview?.task.id === task.id ? "opacity-50" : ""}`}>
                 {task.title}
-                {task.dueAt ? <span className="block text-[10px] text-[var(--muted-foreground)]">Due {new Intl.DateTimeFormat(undefined, { month: "short", day: "numeric" }).format(new Date(task.dueAt))}</span> : null}
+                {task.dueAt ? <span className="block text-[0.75rem] text-[var(--muted-foreground)]">Due {new Intl.DateTimeFormat(undefined, { month: "short", day: "numeric" }).format(new Date(task.dueAt))}</span> : null}
               </button>
             </li>
           ))}

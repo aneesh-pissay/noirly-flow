@@ -36,7 +36,7 @@ export function WorkspaceCustomization({ workspace, canEdit }: { workspace: Work
   const [names, setNames] = useState<Record<TaskStatus, string>>(() =>
     Object.fromEntries(TASK_STATUSES.map((s) => [s, workspace.statusNames[s] === DEFAULT_STATUS_NAMES[s] ? "" : workspace.statusNames[s]])) as Record<TaskStatus, string>);
   const nameProblem = checkStatusNames(names);
-  const savedNote = (key: string) => (saved === key && !save.isPending ? <span className="ml-2 font-mono text-[11px] uppercase tracking-wide text-[var(--muted-foreground)]">Saved</span> : null);
+  const savedNote = (key: string) => (saved === key && !save.isPending ? <span className="ml-2 font-mono text-[0.75rem] text-[var(--muted-foreground)]">Saved</span> : null);
 
   function submitNames(event: FormEvent) {
     event.preventDefault();

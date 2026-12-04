@@ -26,7 +26,7 @@ export function TaskRepeatBadge({ rule }: { rule: RecurrenceRule | null | undefi
 export function TaskBlockedBadge({ blocked }: { blocked: boolean | undefined }) {
   if (!blocked) return null;
   return (
-    <span title="Waiting on another task" className="inline-flex items-center gap-1 font-mono text-[11px] uppercase tracking-wide text-[var(--accent)]">
+    <span title="Waiting on another task" className="inline-flex items-center gap-1 font-mono text-[0.75rem] text-[var(--accent)]">
       <Lock size={11} aria-hidden />Blocked
     </span>
   );
@@ -36,7 +36,7 @@ export function TaskBlockedBadge({ blocked }: { blocked: boolean | undefined }) 
 export function TaskSubtaskBadge({ count }: { count: { done: number; total: number } | undefined }) {
   if (!count) return null;
   return (
-    <span title={`${count.done} of ${count.total} subtasks done`} className="font-mono text-[11px] tracking-wide text-[var(--muted-foreground)]">
+    <span title={`${count.done} of ${count.total} subtasks done`} className="font-mono text-[0.75rem] text-[var(--muted-foreground)]">
       <span aria-hidden>☑ </span>{count.done}/{count.total}
       <span className="sr-only"> subtasks done</span>
     </span>
@@ -47,7 +47,7 @@ export function TaskSubtaskBadge({ count }: { count: { done: number; total: numb
 export function TaskDurationBadge({ minutes }: { minutes: number | null | undefined }) {
   if (!minutes) return null;
   return (
-    <span className="font-mono text-[11px] uppercase tracking-wide text-[var(--muted-foreground)]">
+    <span className="font-mono text-[0.75rem] text-[var(--muted-foreground)]">
       {formatDuration(minutes)}
     </span>
   );
@@ -57,7 +57,7 @@ export function TaskDurationBadge({ minutes }: { minutes: number | null | undefi
 export function TaskStartBadge({ startAt }: { startAt: string | null | undefined }) {
   if (!startAt || !startsLater(startAt)) return null;
   return (
-    <span className="font-mono text-[11px] uppercase tracking-wide text-[var(--muted-foreground)]">
+    <span className="font-mono text-[0.75rem] text-[var(--muted-foreground)]">
       Starts {formatDue(startAt)}
     </span>
   );
@@ -69,7 +69,7 @@ export function TaskDeadlineBadge({ deadlineAt }: { deadlineAt: string | null | 
   if (!label) return null;
   const tone = dueTone(deadlineAt);
   return (
-    <span className={`font-mono text-[11px] uppercase tracking-wide ${dueClassName(tone)}`}>
+    <span className={`font-mono text-[0.75rem] ${dueClassName(tone)}`}>
       {tone === "overdue" ? `Deadline passed · ${label}` : tone === "today" ? "Deadline today" : `Deadline ${label}`}
     </span>
   );
@@ -84,7 +84,7 @@ export function TaskDueBadge({ dueAt, hasTime = false }: {
   const tone = dueTone(dueAt, hasTime);
 
   return (
-    <span className={`font-mono text-[11px] uppercase tracking-wide ${dueClassName(tone)}`}>
+    <span className={`font-mono text-[0.75rem] ${dueClassName(tone)}`}>
       {tone === "overdue"
         ? `Overdue · ${label}`
         : tone === "today"

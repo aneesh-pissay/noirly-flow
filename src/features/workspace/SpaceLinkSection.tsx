@@ -101,7 +101,7 @@ export function SpaceLinkSection({ workspaceId }: { workspaceId: string }) {
             come from the space: add or remove people there and it applies here and in every linked app.
           </p>
           {status.link.syncedAt ? (
-            <p className="font-mono text-[11px] uppercase tracking-wide text-[var(--muted-foreground)]">
+            <p className="font-mono text-[0.75rem] text-[var(--muted-foreground)]">
               Last synced {new Date(status.link.syncedAt).toLocaleString()}
             </p>
           ) : null}
@@ -199,7 +199,7 @@ export function SpaceLinkSection({ workspaceId }: { workspaceId: string }) {
           {(error as Error).message}
         </p>
       ) : notice ? (
-        <p role="status" className="mt-3 font-mono text-[11px] uppercase tracking-wide text-[var(--muted-foreground)]">
+        <p role="status" className="mt-3 font-mono text-[0.75rem] text-[var(--muted-foreground)]">
           {notice}
         </p>
       ) : null}

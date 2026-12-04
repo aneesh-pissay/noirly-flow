@@ -47,7 +47,7 @@ export function HabitsView({ workspaceId }: { workspaceId: string }) {
   return (
     <section className="flex flex-col gap-5">
       <header>
-        <h1 className="text-2xl font-semibold text-[var(--foreground)]">Habits</h1>
+        <h1 className="text-2xl font-medium text-[var(--foreground)]">Habits</h1>
         <p className="mt-1 text-sm text-[var(--muted-foreground)]">
           Repeating tasks marked as habits. A streak is how many times in a row it was done by its due day.
         </p>
@@ -73,7 +73,7 @@ export function HabitsView({ workspaceId }: { workspaceId: string }) {
                 </div>
                 <p className="flex shrink-0 items-center gap-1 text-sm text-[var(--foreground)]" aria-label={`Current streak ${stats.current}, best ${stats.best}`}>
                   <Flame size={15} aria-hidden className={stats.current ? "text-orange-500" : "text-[var(--muted-foreground)]"} />
-                  <span className="font-semibold">{stats.current}</span>
+                  <span className="font-medium">{stats.current}</span>
                   <span className="text-xs text-[var(--muted-foreground)]">· best {stats.best}</span>
                 </p>
               </div>

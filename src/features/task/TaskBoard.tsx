@@ -358,7 +358,7 @@ function ColumnHeader({
           ) : null}
         </div>
         {showStatus ? (
-          <p className="font-mono text-[10px] uppercase tracking-[0.14em] text-[var(--muted-foreground)]">
+          <p className="font-mono text-[0.75rem] text-[var(--muted-foreground)]">
             {STATUS_LABELS[status]}
           </p>
         ) : null}
@@ -428,7 +428,7 @@ function ColumnHeader({
         </button>
       </div>
       {!fallback ? (
-        <p className="text-[11px] text-[var(--muted-foreground)]">
+        <p className="text-[0.75rem] text-[var(--muted-foreground)]">
           This is the only {STATUS_LABELS[status]} column, so it can&apos;t be deleted or change status.
         </p>
       ) : null}

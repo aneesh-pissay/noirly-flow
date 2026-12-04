@@ -124,7 +124,7 @@ export function TaskCalendar({ tasks, onOpenTask }: Props) {
           {WEEKDAYS.map((day) => (
             <div
               key={day}
-              className="px-2 py-2 font-mono text-[10px] uppercase tracking-[0.16em] text-[var(--muted-foreground)]"
+              className="px-2 py-2 font-mono text-[0.75rem] text-[var(--muted-foreground)]"
             >
               {day}
             </div>
@@ -186,7 +186,7 @@ export function TaskCalendar({ tasks, onOpenTask }: Props) {
                             className={`size-1.5 shrink-0 rounded-full ${priorityDotClassName(task.priority)}`}
                           />
                           {time ? (
-                            <span className="shrink-0 font-mono text-[10px] text-[var(--muted-foreground)]">
+                            <span className="shrink-0 font-mono text-[0.75rem] text-[var(--muted-foreground)]">
                               {time}
                             </span>
                           ) : null}
@@ -202,7 +202,7 @@ export function TaskCalendar({ tasks, onOpenTask }: Props) {
                       <button
                         type="button"
                         onClick={() => setExpandedDay(expanded ? null : key)}
-                        className="px-1 text-[10px] text-[var(--muted-foreground)] hover:text-[var(--accent)]"
+                        className="px-1 text-[0.75rem] text-[var(--muted-foreground)] hover:text-[var(--accent)]"
                       >
                         {expanded ? "Show less" : `+${dayTasks.length - DAY_LIMIT} more`}
                       </button>
@@ -217,7 +217,7 @@ export function TaskCalendar({ tasks, onOpenTask }: Props) {
 
       {undated.length > 0 ? (
         <div className="border border-[var(--hairline)] bg-[var(--surface)] p-4">
-          <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-[var(--muted-foreground)]">
+          <p className="font-mono text-[0.75rem] text-[var(--muted-foreground)]">
             No due date
           </p>
           <ul className="mt-2 flex flex-col gap-1">

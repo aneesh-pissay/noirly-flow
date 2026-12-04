@@ -23,7 +23,7 @@ export function ApprovalBadge({ approval }: { approval: Approval | null | undefi
       ? [BadgeCheck, "Approved", "text-[var(--muted-foreground)]"]
       : [CircleAlert, "Changes requested", "text-[var(--accent)]"];
   return (
-    <span className={`inline-flex items-center gap-1 font-mono text-[11px] uppercase tracking-wide ${tone}`}>
+    <span className={`inline-flex items-center gap-1 font-mono text-[0.75rem] ${tone}`}>
       <Icon size={11} aria-hidden />{label}
     </span>
   );
@@ -68,7 +68,7 @@ export function ApprovalPanel({ workspaceId, task, members, meId }: {
   if (!approval && (closed || !actions.request)) return null;
   return (
     <section aria-labelledby="approval-title" className="space-y-2">
-      <p id="approval-title" className="font-mono text-[10px] uppercase tracking-[0.16em] text-[var(--muted-foreground)]">Approval</p>
+      <p id="approval-title" className="font-mono text-[0.75rem] text-[var(--muted-foreground)]">Approval</p>
       {error ? <p role="alert" className="text-sm text-[var(--accent)]">{error}</p> : null}
       {approval ? (
         <div className="space-y-2 text-sm">

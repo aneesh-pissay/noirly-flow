@@ -108,9 +108,9 @@ function Detail({ workspaceId, goalId }: { workspaceId: string; goalId: string }
       <Link href={`/w/${workspaceId}/goals`} className="text-sm text-[var(--muted-foreground)] hover:underline">← Goals</Link>
       <header className="flex flex-col gap-3">
         <div className="flex flex-wrap items-center gap-3">
-          <h1 className="text-2xl font-semibold text-[var(--foreground)]">{data.name}</h1>
+          <h1 className="text-2xl font-medium text-[var(--foreground)]">{data.name}</h1>
           <StateChip state={goalState(data.progress, data.targetAt, now)} />
-          {data.archived ? <span className="font-mono text-[11px] uppercase tracking-wide text-[var(--muted-foreground)]">Archived</span> : null}
+          {data.archived ? <span className="font-mono text-[0.75rem] text-[var(--muted-foreground)]">Archived</span> : null}
         </div>
         <ProgressBar progress={data.progress} label="Goal progress" />
         {canWrite ? (
@@ -145,7 +145,7 @@ function Detail({ workspaceId, goalId }: { workspaceId: string; goalId: string }
       {error ? <p role="alert" className="text-sm text-[var(--accent)]">{error}</p> : null}
 
       <div role="group" aria-labelledby="milestones-heading" className="flex flex-col gap-3">
-        <h2 id="milestones-heading" className="font-mono text-[11px] uppercase tracking-[0.16em] text-[var(--muted-foreground)]">
+        <h2 id="milestones-heading" className="font-mono text-[0.75rem] text-[var(--muted-foreground)]">
           Milestones · {data.milestones.length}
         </h2>
         {data.milestones.length ? (
@@ -188,7 +188,7 @@ function Detail({ workspaceId, goalId }: { workspaceId: string; goalId: string }
       </div>
 
       <div className="flex flex-col gap-4">
-        <h2 className="font-mono text-[11px] uppercase tracking-[0.16em] text-[var(--muted-foreground)]">
+        <h2 className="font-mono text-[0.75rem] text-[var(--muted-foreground)]">
           Open tasks · {open.length}{doneCount ? ` (${doneCount} done)` : ""}
         </h2>
         {canWrite ? (

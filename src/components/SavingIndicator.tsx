@@ -13,7 +13,7 @@ export function SavingIndicator() {
       aria-live="polite"
       aria-busy="true"
     >
-      <p className="font-mono text-[11px] tracking-[0.16em] uppercase text-[var(--muted-foreground)]">
+      <p className="font-mono text-[0.75rem] text-[var(--muted-foreground)]">
         <span className="busy-dots mr-2 text-[var(--foreground)]">···</span>
         Saving
       </p>

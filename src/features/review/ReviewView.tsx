@@ -110,7 +110,7 @@ function Review({ workspaceId }: { workspaceId: string }) {
     <section className="flex flex-col gap-6">
       <header className="flex flex-wrap items-end justify-between gap-3">
         <div>
-          <h1 className="text-2xl font-semibold text-[var(--foreground)]">Review</h1>
+          <h1 className="text-2xl font-medium text-[var(--foreground)]">Review</h1>
           <p className="mt-1 text-sm text-[var(--muted-foreground)]">
             {mode === "daily" ? fmt(now, { weekday: "long", month: "long", day: "numeric" }) : `Week of ${fmt(since, { month: "long", day: "numeric" })}`}
             {" · "}
@@ -138,7 +138,7 @@ function Review({ workspaceId }: { workspaceId: string }) {
       </header>
 
       <div role="group" aria-labelledby="review-done">
-        <h2 id="review-done" className="mb-2 font-mono text-[11px] uppercase tracking-[0.16em] text-[var(--muted-foreground)]">
+        <h2 id="review-done" className="mb-2 font-mono text-[0.75rem] text-[var(--muted-foreground)]">
           {mode === "daily" ? "Done today" : "Done this week"} <span>· {finished.length}</span>
         </h2>
         {finished.length ? (

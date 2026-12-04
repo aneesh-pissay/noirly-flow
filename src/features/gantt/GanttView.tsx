@@ -109,9 +109,9 @@ export function GanttView({ tasks, canWrite, onOpenTask, onPatch }: {
               {/* Days. */}
               <div className="flex h-10 border-b border-[var(--hairline)]">
                 {Array.from({ length: days }, (_, i) => first + i).map((day) => (
-                  <div key={day} className={`relative shrink-0 border-l border-[var(--hairline)] text-center font-mono text-[10px] ${day === today ? "text-[var(--accent)]" : "text-[var(--muted-foreground)]"} ${weekend(day) ? "bg-[var(--surface-2)]" : ""}`}
+                  <div key={day} className={`relative shrink-0 border-l border-[var(--hairline)] text-center font-mono text-[0.75rem] ${day === today ? "text-[var(--accent)]" : "text-[var(--muted-foreground)]"} ${weekend(day) ? "bg-[var(--surface-2)]" : ""}`}
                     style={{ width: DAY_PX }}>
-                    {dayLabel(day) === 1 || day === first ? <span className="absolute left-1 top-0.5 whitespace-nowrap text-[9px] uppercase">{monthLabel(day)}</span> : null}
+                    {dayLabel(day) === 1 || day === first ? <span className="absolute left-1 top-0.5 whitespace-nowrap text-[0.75rem]">{monthLabel(day)}</span> : null}
                     <span className="absolute inset-x-0 bottom-1">{dayLabel(day)}</span>
                   </div>
                 ))}
@@ -186,7 +186,7 @@ export function GanttView({ tasks, canWrite, onOpenTask, onPatch }: {
       )}
       {undated.length ? (
         <div>
-          <h3 className="mb-2 font-mono text-[11px] uppercase tracking-[0.16em] text-[var(--muted-foreground)]">No dates · {undated.length}</h3>
+          <h3 className="mb-2 font-mono text-[0.75rem] text-[var(--muted-foreground)]">No dates · {undated.length}</h3>
           <ul className="flex flex-wrap gap-2">
             {undated.map((task) => (
               <li key={task.id}>

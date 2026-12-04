@@ -49,7 +49,7 @@ export function AccessTokensSection() {
   const error = create.error ?? revoke.error;
   return (
     <section aria-labelledby="api-tokens-title" className="border border-[var(--hairline)] bg-[var(--surface)] p-5">
-      <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-[var(--muted-foreground)]">Developers</p>
+      <p className="font-mono text-[0.75rem] text-[var(--muted-foreground)]">Developers</p>
       <h2 id="api-tokens-title" className="mt-1 text-sm font-medium text-[var(--foreground)]">API tokens</h2>
       <p className="mt-2 text-sm text-[var(--muted-foreground)]">
         Use Flow&apos;s API from scripts and other tools. A token acts as you, with your access to every workspace
@@ -108,7 +108,7 @@ export function AccessTokensSection() {
             <li key={token.id} className="flex flex-wrap items-center gap-x-3 gap-y-1 py-2.5 text-sm">
               <div className="min-w-0 flex-1">
                 <p className="truncate text-[var(--foreground)]">{token.name}</p>
-                <p className="font-mono text-[11px] text-[var(--muted-foreground)]">
+                <p className="font-mono text-[0.75rem] text-[var(--muted-foreground)]">
                   {token.hint} · {token.scope === "read" ? "read only" : "read and write"}
                 </p>
               </div>

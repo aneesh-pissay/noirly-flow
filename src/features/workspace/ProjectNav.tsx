@@ -106,7 +106,7 @@ export function ProjectNav({ workspaceId }: Props) {
   return (
     <section>
       <div className="flex items-center justify-between px-2 pb-2">
-        <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-[var(--muted-foreground)]">
+        <p className="font-mono text-[0.75rem] text-[var(--muted-foreground)]">
           Projects
         </p>
         {canWrite ? (
@@ -152,7 +152,7 @@ export function ProjectNav({ workspaceId }: Props) {
       ) : null}
       {favorites.length ? (
         <>
-          <p className="px-2 pb-2 font-mono text-[10px] uppercase tracking-[0.16em] text-[var(--muted-foreground)]">Favourites</p>
+          <p className="px-2 pb-2 font-mono text-[0.75rem] text-[var(--muted-foreground)]">Favourites</p>
           <ul className="mb-4 flex flex-col gap-1" aria-label="Favourite projects">
             {favorites.map((project) => (
               <li key={project.id}>

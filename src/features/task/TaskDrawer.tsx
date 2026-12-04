@@ -231,7 +231,7 @@ export function TaskDrawer({ workspaceId, taskId, initialTask, onClose }: Props)
       />
       <aside className="relative z-10 flex h-full w-full max-w-md flex-col border-l border-[var(--hairline)] bg-[var(--bg)]">
         <header className="flex items-center justify-between border-b border-[var(--hairline)] px-5 py-4">
-          <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-[var(--muted-foreground)]">
+          <p className="font-mono text-[0.75rem] text-[var(--muted-foreground)]">
             Task
           </p>
           <CopyTaskLink workspaceId={workspaceId} taskId={taskId} />
@@ -270,7 +270,7 @@ export function TaskDrawer({ workspaceId, taskId, initialTask, onClose }: Props)
                 onBlur={() => {
                   if (dirty && title.trim()) persist({ title: title.trim() });
                 }}
-                className="w-full bg-transparent text-xl font-semibold text-[var(--foreground)] outline-none read-only:text-[var(--muted-foreground)]"
+                className="w-full bg-transparent text-xl font-medium text-[var(--foreground)] outline-none read-only:text-[var(--muted-foreground)]"
               />
 
               <textarea
@@ -441,7 +441,7 @@ export function TaskDrawer({ workspaceId, taskId, initialTask, onClose }: Props)
               </div>
 
               <section>
-                <p className="mb-2 font-mono text-[10px] uppercase tracking-[0.16em] text-[var(--muted-foreground)]">
+                <p className="mb-2 font-mono text-[0.75rem] text-[var(--muted-foreground)]">
                   Assignees
                 </p>
                 <div className="flex flex-wrap gap-2">
@@ -478,7 +478,7 @@ export function TaskDrawer({ workspaceId, taskId, initialTask, onClose }: Props)
 
               {task ? (
                 <section aria-label="Focus">
-                  <p className="mb-2 font-mono text-[10px] uppercase tracking-[0.16em] text-[var(--muted-foreground)]">Focus</p>
+                  <p className="mb-2 font-mono text-[0.75rem] text-[var(--muted-foreground)]">Focus</p>
                   <StartFocus task={task} />
                 </section>
               ) : null}

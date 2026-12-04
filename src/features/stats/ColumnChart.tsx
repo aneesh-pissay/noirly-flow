@@ -43,7 +43,7 @@ export function ColumnChart({ title, columns, unit }: { title: string; columns: 
           <div aria-hidden className="pointer-events-none absolute inset-x-0 top-0" style={{ height: plotHeight }}>
             {[top, top / 2, 0].map((tick) => (
               <div key={tick} className="absolute inset-x-0 flex items-center gap-2" style={{ top: plotHeight - (tick / top) * plotHeight }}>
-                <span className="w-6 -translate-y-1/2 text-right text-[10px] tabular-nums text-[var(--muted-foreground)]">{Number.isInteger(tick) ? tick : ""}</span>
+                <span className="w-6 -translate-y-1/2 text-right text-[0.75rem] tabular-nums text-[var(--muted-foreground)]">{Number.isInteger(tick) ? tick : ""}</span>
                 <span className="h-px flex-1 -translate-y-1/2 bg-[var(--hairline)]" />
               </div>
             ))}
@@ -58,7 +58,7 @@ export function ColumnChart({ title, columns, unit }: { title: string; columns: 
                   {/* The whole slot is the hover target; the column is capped at 24px. */}
                   <div className={`w-full max-w-6 rounded-t ${active === i ? "bg-[var(--foreground)]" : "bg-[var(--accent)]"} group-focus-visible:ring-2 group-focus-visible:ring-[var(--accent)]`} style={{ height }} />
                   {i === peak && c.value ? (
-                    <span aria-hidden className="absolute text-[10px] tabular-nums text-[var(--foreground)]" style={{ bottom: height + 2 }}>{c.value}</span>
+                    <span aria-hidden className="absolute text-[0.75rem] tabular-nums text-[var(--foreground)]" style={{ bottom: height + 2 }}>{c.value}</span>
                   ) : null}
                   {active === i ? (
                     <span role="tooltip" className="pointer-events-none absolute z-10 whitespace-nowrap rounded-md border border-[var(--hairline)] bg-[var(--bg)] px-2 py-1 text-xs text-[var(--foreground)] shadow" style={{ bottom: height + 18 }}>
@@ -72,7 +72,7 @@ export function ColumnChart({ title, columns, unit }: { title: string; columns: 
           <div aria-hidden className="ml-8 mt-1 flex gap-[2px]">
             {/* About six labels, on one line each, ending on the latest column. */}
             {columns.map((c, i) => (
-              <span key={c.key} className="flex-1 overflow-visible whitespace-nowrap text-center text-[10px] text-[var(--muted-foreground)]">
+              <span key={c.key} className="flex-1 overflow-visible whitespace-nowrap text-center text-[0.75rem] text-[var(--muted-foreground)]">
                 {(columns.length - 1 - i) % Math.ceil(columns.length / 6) === 0 ? c.label : ""}
               </span>
             ))}

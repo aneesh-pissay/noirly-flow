@@ -99,7 +99,7 @@ export function TaskDatePicker({ value, time = "", onChange, disabled = false, w
           <p className="text-sm font-medium">{new Intl.DateTimeFormat(undefined, { month: "long", year: "numeric" }).format(new Date(cursor.year, cursor.month, 1))}</p>
           <button type="button" aria-label="Next month" onClick={() => changeMonth(1)} className="grid size-9 place-items-center rounded-lg hover:bg-[var(--bg)]"><ChevronRight size={17} /></button>
         </div>
-        <div className="grid grid-cols-7 text-center text-[11px] text-[var(--muted-foreground)]">
+        <div className="grid grid-cols-7 text-center text-[0.75rem] text-[var(--muted-foreground)]">
           {WEEKDAYS.map((day) => <span key={day} className="py-1">{day}</span>)}
         </div>
         <div className="grid grid-cols-7 gap-1">
@@ -112,7 +112,7 @@ export function TaskDatePicker({ value, time = "", onChange, disabled = false, w
             return <button key={key} type="button" aria-pressed={isSelected}
               aria-label={new Intl.DateTimeFormat(undefined, { dateStyle: "full" }).format(new Date(cursor.year, cursor.month, day))}
               onClick={() => { onChange(key, time); setOpen(false); }}
-              className={`grid aspect-square place-items-center rounded-lg text-sm hover:bg-[var(--accent-soft)] ${isSelected ? "bg-[var(--accent)] font-semibold text-[var(--accent-ink)]" : isToday ? "ring-1 ring-[var(--accent)]" : ""}`}>
+              className={`grid aspect-square place-items-center rounded-lg text-sm hover:bg-[var(--accent-soft)] ${isSelected ? "bg-[var(--accent)] font-medium text-[var(--accent-ink)]" : isToday ? "ring-1 ring-[var(--accent)]" : ""}`}>
               {day}
             </button>;
           })}

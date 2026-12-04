@@ -25,7 +25,7 @@ export function CalendarSyncSection() {
   const calendars = status.data?.calendars ?? [];
   return (
     <section id="calendar-sync" aria-labelledby="calendar-sync-title" className="scroll-mt-6 border border-[var(--hairline)] bg-[var(--surface)] p-5">
-      <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-[var(--muted-foreground)]">Integrations</p>
+      <p className="font-mono text-[0.75rem] text-[var(--muted-foreground)]">Integrations</p>
       <h2 id="calendar-sync-title" className="mt-1 text-sm font-medium text-[var(--foreground)]">Two-way calendar sync</h2>
       <p className="mt-2 text-sm text-[var(--muted-foreground)]">
         Flow makes a “Noirly Flow” calendar in your account with your dated tasks (assigned to you, or unassigned ones you

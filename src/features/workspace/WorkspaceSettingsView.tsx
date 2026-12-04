@@ -161,7 +161,7 @@ export function WorkspaceSettingsView({ workspaceId }: { workspaceId: string }) 
             {(renameMutation.error as Error).message}
           </p>
         ) : renameMutation.isSuccess ? (
-          <p className="mt-2 font-mono text-[11px] uppercase tracking-wide text-[var(--muted-foreground)]">
+          <p className="mt-2 font-mono text-[0.75rem] text-[var(--muted-foreground)]">
             Saved
           </p>
         ) : null}

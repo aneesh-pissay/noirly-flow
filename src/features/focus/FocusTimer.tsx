@@ -103,7 +103,7 @@ export function FocusTimer() {
   return (
     <div role="region" aria-label="Focus timer"
       className="fixed bottom-4 right-4 z-50 w-64 rounded-2xl border border-[var(--hairline)] bg-[var(--surface)] p-3 shadow-xl">
-      <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-[var(--muted-foreground)]">
+      <p className="font-mono text-[0.75rem] text-[var(--muted-foreground)]">
         {session.phase === "focus" ? "Focus" : "Break"}{!running && !finished ? " · paused" : ""}
       </p>
       <Link href={`/w/${session.workspaceId}/t/${session.taskId}`} className="block truncate text-sm text-[var(--foreground)] hover:underline">
